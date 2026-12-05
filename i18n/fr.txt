@@ -80,203 +80,205 @@
 88|À votre tour, dès que vous déplacez un pion, vous devez jouer votre coup avec ce pion ; vous ne pouvez plus utiliser votre coup avec un autre.
 89|Annoncez la case de départ
 90|Le joueur qui déplace un pion pour un coup ou une frappe annonce à voix haute la case de départ du pion (par exemple « K-14 »). Comme le terrain compte beaucoup de cases, l'ancienne position n'est ainsi pas oubliée s'il faut recompter ou remettre le pion en place après la frappe.
-91|Une seule conduite de balle
-92|Quel que soit le nombre de tours de coups, le footballeur en possession ne peut conduire le ballon qu'une seule fois pendant les tours de coups entre deux frappes. Après une frappe, le footballeur qui reçoit le ballon peut lui aussi le conduire une fois ; si le même footballeur récupère le ballon après une autre frappe, il retrouve ce droit.
-93|Interdit de bouger le terrain
-94|Déplacer volontairement le terrain pour gêner le coup ou la frappe de l'adversaire est strictement interdit. Le joueur qui le fait perd par forfait et le match s'arrête.
-95|On ne touche aucun pion hors de son coup
-96|À votre tour, en dehors du coup que vous jouez, vous ne pouvez déplacer aucun pion du terrain, gardiens compris. Seule exception : si le pion joué n'est pas bien dans sa case au moment de le poser, vous pouvez le replacer dans la case avec l'accord de l'adversaire, qui doit en être informé. Le placement du gardien avec la tige avant un tir n'est pas concerné par cette règle.
-97|Pion mal placé dans sa case
-98|Si un pion se trouve à cheval sur deux cases, signalez-le à votre adversaire pendant ce coup et faites-lui placer le pion sur la bonne case. Si du temps a passé et qu'on ne sait plus sur quelle case se trouve un pion, c'est le propriétaire du pion qui décide de sa case.
-107|Le frappeur
-108|Le footballeur qui a frappé ne peut pas reprendre le ballon même s'il en est le plus proche ; il est ignoré dans le calcul.
-109|Ballon sorti
-110|Si le ballon sort du terrain, le joueur adverse le plus proche de l'endroit de la sortie en prend possession et le ballon est placé sur sa case. Même si le ballon sort après avoir touché un adversaire, il est considéré comme sorti par l'équipe qui a frappé.
-111|Gardien
-112|Pour calculer la possession, le gardien est supposé se trouver sur la case de la surface de but située du côté le plus proche du ballon, et sa distance est comptée depuis cette case. Si ce calcul donne la possession au gardien, c'est son coéquipier le plus proche qui prend le ballon, placé sur la case de ce dernier.
-113|Tir et maniement du gardien
-114|Le joueur qui décide de tirer au but doit l'annoncer à son adversaire avant la frappe. L'adversaire place le gardien où il veut à l'aide de la tige située derrière lui ; dès qu'il lâche la tige, il ne peut plus toucher au gardien, qui reste où il est. Contrairement au baby-foot, on ne fait ni tourner ni bouger le gardien pendant le tir : le gardien est placé d'abord, le tir vient ensuite.
-115|Décision sur la ligne
-116|Pour un but ou une sortie, le ballon doit avoir entièrement franchi la ligne : vu de dessus, il ne doit pas la toucher.
-117|Règles optionnelles
-118|Elles sont facultatives. Les équipes doivent convenir avant le match de celles qui s'appliquent.
-119|Interception
-120|Stratégie +
-121|Si un joueur de l'équipe sans ballon peut atteindre, grâce à sa force de placement, la case de l'adversaire en possession et que son niveau général est supérieur, il prend le ballon et joue son coup en partant de n'importe quelle case voisine de celle où il l'a pris.
-122|Si son niveau général est inférieur, on ajoute +3 au niveau général pour chaque unité de placement restante après avoir atteint l'adversaire. Exemple : un footballeur de placement 5 et de niveau 80 qui atteint son adversaire à la 3e case compte pour 86.
-123|Si, après calcul, les niveaux sont égaux, la tentative échoue et le coup est rejoué.
-124|Met en avant la réflexion stratégique et le calcul ; réduit la fluidité car les coups sont plus lents.
-125|Pas de but depuis sa moitié
-126|Fluidité +
-127|Si le joueur en possession frappe depuis derrière la ligne médiane, le but ne compte pas et la frappe est rejouée.
-128|Réduit les sorties du ballon et fluidifie le jeu ; rend les buts plus difficiles.
-129|Hors-jeu
-130|Réalisme +
-131|Si un joueur de l'équipe qui frappe se trouve 1 case ou plus devant la rangée du dernier joueur adverse, il est ignoré dans le calcul de la possession.
-132|Réduit le nombre de buts et offre un match plus réaliste.
-133|Touche pour nous
-134|Si le ballon touche un joueur et sort par la ligne de touche, la touche revient à l'adversaire de l'équipe touchée. Le ballon est posé sur la case du joueur de l'équipe bénéficiaire le plus proche de l'endroit de la sortie.
-135|Peut provoquer des désaccords du type « touché / pas touché » entre les équipes.
-136|Trois corners, un penalty
-137|Attaque +
-138|Si le ballon touche un joueur adverse et sort par la ligne de but, cela compte comme un corner ; les corners ne sont pas joués et 3 corners donnent 1 penalty.
-139|Pendant le penalty, les défenseurs placés devant le but sont retirés temporairement puis remis sur les mêmes cases après la frappe.
-140|Les cartes spéciales comptent
-141|Collection
-142|Les cartes spéciales, réservées à ceux qui complètent la collection, entrent en jeu et donnent un avantage à leur propriétaire.
-143|Le match est plus équitable si les deux camps possèdent ces cartes.
-144|Passes obligatoires
-145|Avant de commencer, les équipes s'accordent sur un nombre x. Pour obtenir le droit de tirer au but, une équipe doit réussir au moins x passes précises d'affilée sans perdre le ballon.
-146|Le nombre x est fixé d'un commun accord.
-147|02 — Vos retours
-148|Si vous avez joué à la version d'essai, votre avis façonnera la version finale du jeu.
-149|JavaScript doit être activé dans votre navigateur pour répondre au sondage.
-150|© 2026 Soccer Chess. Tous droits réservés.
-151|Page d'accueil de Soccer Chess
-152|Menu principal
-154|Logo de Soccer Chess
-155|Écrivez la situation ici
-156|Les deux facettes du jeu
-157|Ouvrir le terrain en grand format
-158|Terrain de Soccer Chess : terrain de football quadrillé de 30 colonnes et 40 rangées
-159|Échauffement
-160|D'abord, faisons connaissance.
-161|Votre tranche d'âge ?
-162|12 ans et moins
-163|45 ans et plus
-164|Combien de matchs avez-vous joués ?
-165|7 ou plus
-166|À combien avez-vous joué ?
-167|2 personnes
-168|3–4 personnes
-169|5 ou plus
-170|Votre rapport aux jeux de société ?
-171|J'y joue souvent
-172|De temps en temps
-173|Rarement
-174|Et au football ?
-175|Je joue et je regarde
-176|Je regarde seulement
-177|Peu d'intérêt
-178|Règles
-179|Comment s'est passé l'apprentissage du jeu ?
-180|Apprendre les règles, c'était comment ?
-181|Très facile
-182|Facile
-183|Moyen
-184|Difficile
-185|Très difficile
-186|Combien de temps pour comprendre les règles ?
-187|Moins de 5 minutes
-188|5–15 minutes
-189|15–30 minutes
-190|Plus de 30 minutes
-191|Où avez-vous appris les règles ?
-192|Sur ce site
-193|Dans les règles écrites
-194|Quelqu'un me les a expliquées
-195|En jouant
-196|Y a-t-il eu des désaccords sur les règles pendant le match ?
-197|Jamais
-198|Une ou deux fois
-199|Souvent
-200|Calculer qui a le ballon (compter les cases), c'était comment ?
-201|Facile et rapide
-202|Correct
-203|Ça ralentit le jeu
-204|Déroutant
-205|Sur le terrain
-206|Le match lui-même.
-207|Avec combien de tours de coups avez-vous joué ?
-208|1 tour
-209|2 tours
-210|3 ou plus
-211|Combien de temps a duré un match environ ?
-212|Moins de 15 minutes
-213|30–60 minutes
-214|Plus d'une heure
-215|Que pensez-vous de la durée du match ?
-216|Courte
-217|Juste comme il faut
-218|Longue
-219|Frapper le ballon, c'était comment ?
-220|Difficile mais amusant
-221|Trop facile
-222|Qu'est-ce qui a le plus pesé dans le match ?
-223|Équilibré
-224|Adresse de frappe
-225|Quelles règles optionnelles avez-vous essayées ?
-226|Aucune
-227|Que pensez-vous de la qualité du terrain, des pions, du ballon et du gardien ?
-228|Très bonne
-229|Bonne
-230|Faible
-231|Depuis les tribunes
-232|Votre impression générale.
-233|Qu'avez-vous le plus aimé ?
-234|Élaborer une stratégie
-235|Frapper le ballon
-236|Marquer des buts
-237|Contrarier le plan adverse
-238|La compétition entre amis
-239|Les cartes des footballeurs et leurs valeurs
-240|Quelle note sur 10 donnez-vous à Soccer Chess ?
-241|Rejoueriez-vous ?
-242|Absolument
-243|Probablement
-244|Pas sûr
-245|Je ne pense pas
-246|Le recommanderiez-vous à un ami ?
-247|Peut-être
-248|Non
-249|Coup de sifflet final
-250|Dernières questions avant la mise en vente.
-251|L'achèteriez-vous s'il était mis en vente ?
-252|Je l'achèterais tout de suite
-253|Ça dépend du prix
-254|Je l'achèterais pour l'offrir
-255|Je ne l'achèterais pas
-256|Selon vous, quel serait un prix raisonnable ? (livres turques)
-257|Ce site a-t-il suffi pour comprendre les règles ?
-258|Oui, c'était suffisant
-259|En partie
-260|Une vidéo serait mieux
-261|Envoi trop rapide. Pouvez-vous réessayer dans une minute ?
-262|Échec de l'envoi. Pouvez-vous vérifier votre connexion et réessayer ?
-263|Plusieurs choix possibles
-264|ex. 2500
-266|répondues
-267|Environ 2 minutes. Aucune question n'est obligatoire ; cochez ce qui vous correspond et passez le reste.
-268|Envoyer les réponses et passer aux avis et suggestions détaillés
-269|Pouvez-vous répondre à au moins une question avant d'envoyer ?
-270|Envoi en cours…
-271|Votre nom ou un moyen de vous joindre, si vous le souhaitez
-272|Que changeriez-vous ? Quelle règle vous a dérouté ? Tout ce qui vous vient à l'esprit nous est utile.
-273|Envoyer
-274|Terminer sans écrire
-275|Vos réponses sont bien arrivées
-276|Avis et suggestions détaillés
-277|Les options ne disent pas tout. Écrivez avec vos mots votre idée pour améliorer le jeu, un problème rencontré ou ce qui vous a plu.
-278|Votre avis et vos suggestions
-279|Nom / contact (facultatif)
-280|Pouvez-vous écrire quelques phrases à envoyer ? Si vous préférez ne rien écrire, choisissez "Terminer sans écrire".
-281|Terminé
-282|Merci, vous êtes l'homme du match.
-283|Nous avons bien reçu vos réponses et votre avis. Vous aurez votre part dans la version finale de Soccer Chess.
-284|Nous avons bien reçu vos réponses. Vous aurez votre part dans la version finale de Soccer Chess.
-285|Vous
-286|Ajoutez des précisions ou posez une nouvelle question
-287|Pouvez-vous décrire la situation en quelques mots ?
-288|L'Arbitre IA décide…
-289|Question posée trop vite. Pouvez-vous réessayer dans une minute ?
-290|L'Arbitre IA ne peut pas répondre pour le moment.
-291|Impossible de joindre l'Arbitre IA.
-294|Effacer la conversation
-99|Sanction de la faute : penalty
-100|Si un joueur déplace un pion en dehors de son tour pour en tirer avantage, son adversaire obtient un penalty. Pendant le penalty, les pions placés devant le but dans la surface de réparation sont retirés temporairement du terrain, en veillant à ne pas oublier leurs cases, puis remis en place juste après la frappe.
-101|Pas de frappe avant la fin des tours
-102|Personne ne peut frapper avant la fin du nombre de tours de coups convenu. Si vous trouvez un bon angle de tir ou de passe avant la fin des tours, demandez à votre adversaire : s'il accepte, vous frappez aussitôt ; sinon, les coups continuent jusqu'à la fin des tours et la frappe a lieu ensuite.
-103|But marqué sans annonce
-104|Un but marqué sans avoir annoncé le tir à l'adversaire, volontairement ou par erreur, ne compte pas. On procède comme si le ballon était sorti : le coéquipier le plus proche du gardien du but concerné prend le ballon, qui est placé sur sa case.
-105|Après un but
-106|Après chaque but, le jeu reprend avec le joueur de l'équipe qui a encaissé le but le plus proche du point central.
+91|Placer le ballon dans sa case
+92|Si le pion du joueur en possession touche la case où se trouve le ballon, il peut, avant la frappe, placer le ballon n'importe où dans cette case et frapper depuis là. Le ballon ne peut pas être déplacé dans une autre case ; le placer à la main ne compte pas comme une frappe.
+93|Une seule conduite de balle
+94|Quel que soit le nombre de tours de coups, le footballeur en possession ne peut conduire le ballon qu'une seule fois pendant les tours de coups entre deux frappes. Après une frappe, le footballeur qui reçoit le ballon peut lui aussi le conduire une fois ; si le même footballeur récupère le ballon après une autre frappe, il retrouve ce droit.
+95|Interdit de bouger le terrain
+96|Déplacer volontairement le terrain pour gêner le coup ou la frappe de l'adversaire est strictement interdit. Le joueur qui le fait perd par forfait et le match s'arrête.
+97|On ne touche aucun pion hors de son coup
+98|À votre tour, en dehors du coup que vous jouez, vous ne pouvez déplacer aucun pion du terrain, gardiens compris. Seule exception : si le pion joué n'est pas bien dans sa case au moment de le poser, vous pouvez le replacer dans la case avec l'accord de l'adversaire, qui doit en être informé. Le placement du gardien avec la tige avant un tir n'est pas concerné par cette règle.
+99|Pion mal placé dans sa case
+100|Si un pion se trouve à cheval sur deux cases, signalez-le à votre adversaire pendant ce coup et faites-lui placer le pion sur la bonne case. Si du temps a passé et qu'on ne sait plus sur quelle case se trouve un pion, c'est le propriétaire du pion qui décide de sa case.
+101|Sanction de la faute : penalty
+102|Si un joueur déplace un pion en dehors de son tour pour en tirer avantage, son adversaire obtient un penalty. Pendant le penalty, les pions placés devant le but dans la surface de réparation sont retirés temporairement du terrain, en veillant à ne pas oublier leurs cases, puis remis en place juste après la frappe.
+103|Pas de frappe avant la fin des tours
+104|Personne ne peut frapper avant la fin du nombre de tours de coups convenu. Si vous trouvez un bon angle de tir ou de passe avant la fin des tours, demandez à votre adversaire : s'il accepte, vous frappez aussitôt ; sinon, les coups continuent jusqu'à la fin des tours et la frappe a lieu ensuite.
+105|But marqué sans annonce
+106|Un but marqué sans avoir annoncé le tir à l'adversaire, volontairement ou par erreur, ne compte pas. On procède comme si le ballon était sorti : le coéquipier le plus proche du gardien du but concerné prend le ballon, qui est placé sur sa case.
+107|Après un but
+108|Après chaque but, le jeu reprend avec le joueur de l'équipe qui a encaissé le but le plus proche du point central.
+109|Le frappeur
+110|Le footballeur qui a frappé ne peut pas reprendre le ballon même s'il en est le plus proche ; il est ignoré dans le calcul.
+111|Ballon sorti
+112|Si le ballon sort du terrain, le joueur adverse le plus proche de l'endroit de la sortie en prend possession et le ballon est placé sur sa case. Même si le ballon sort après avoir touché un adversaire, il est considéré comme sorti par l'équipe qui a frappé.
+113|Gardien
+114|Pour calculer la possession, le gardien est supposé se trouver sur la case de la surface de but située du côté le plus proche du ballon, et sa distance est comptée depuis cette case. Si ce calcul donne la possession au gardien, c'est son coéquipier le plus proche qui prend le ballon, placé sur la case de ce dernier.
+115|Tir et maniement du gardien
+116|Le joueur qui décide de tirer au but doit l'annoncer à son adversaire avant la frappe. L'adversaire place le gardien où il veut à l'aide de la tige située derrière lui ; dès qu'il lâche la tige, il ne peut plus toucher au gardien, qui reste où il est. Contrairement au baby-foot, on ne fait ni tourner ni bouger le gardien pendant le tir : le gardien est placé d'abord, le tir vient ensuite.
+117|Décision sur la ligne
+118|Pour un but ou une sortie, le ballon doit avoir entièrement franchi la ligne : vu de dessus, il ne doit pas la toucher.
+119|Règles optionnelles
+120|Elles sont facultatives. Les équipes doivent convenir avant le match de celles qui s'appliquent.
+121|Interception
+122|Stratégie +
+123|Si un joueur de l'équipe sans ballon peut atteindre, grâce à sa force de placement, la case de l'adversaire en possession et que son niveau général est supérieur, il prend le ballon et joue son coup en partant de n'importe quelle case voisine de celle où il l'a pris.
+124|Si son niveau général est inférieur, on ajoute +3 au niveau général pour chaque unité de placement restante après avoir atteint l'adversaire. Exemple : un footballeur de placement 5 et de niveau 80 qui atteint son adversaire à la 3e case compte pour 86.
+125|Si, après calcul, les niveaux sont égaux, la tentative échoue et le coup est rejoué.
+126|Met en avant la réflexion stratégique et le calcul ; réduit la fluidité car les coups sont plus lents.
+127|Pas de but depuis sa moitié
+128|Fluidité +
+129|Si le joueur en possession frappe depuis derrière la ligne médiane, le but ne compte pas et la frappe est rejouée.
+130|Réduit les sorties du ballon et fluidifie le jeu ; rend les buts plus difficiles.
+131|Hors-jeu
+132|Réalisme +
+133|Si un joueur de l'équipe qui frappe se trouve 1 case ou plus devant la rangée du dernier joueur adverse, il est ignoré dans le calcul de la possession.
+134|Réduit le nombre de buts et offre un match plus réaliste.
+135|Touche pour nous
+136|Si le ballon touche un joueur et sort par la ligne de touche, la touche revient à l'adversaire de l'équipe touchée. Le ballon est posé sur la case du joueur de l'équipe bénéficiaire le plus proche de l'endroit de la sortie.
+137|Peut provoquer des désaccords du type « touché / pas touché » entre les équipes.
+138|Trois corners, un penalty
+139|Attaque +
+140|Si le ballon touche un joueur adverse et sort par la ligne de but, cela compte comme un corner ; les corners ne sont pas joués et 3 corners donnent 1 penalty.
+141|Pendant le penalty, les défenseurs placés devant le but sont retirés temporairement puis remis sur les mêmes cases après la frappe.
+142|Les cartes spéciales comptent
+143|Collection
+144|Les cartes spéciales, réservées à ceux qui complètent la collection, entrent en jeu et donnent un avantage à leur propriétaire.
+145|Le match est plus équitable si les deux camps possèdent ces cartes.
+146|Passes obligatoires
+147|Avant de commencer, les équipes s'accordent sur un nombre x. Pour obtenir le droit de tirer au but, une équipe doit réussir au moins x passes précises d'affilée sans perdre le ballon.
+148|Le nombre x est fixé d'un commun accord.
+149|02 — Vos retours
+150|Si vous avez joué à la version d'essai, votre avis façonnera la version finale du jeu.
+151|JavaScript doit être activé dans votre navigateur pour répondre au sondage.
+152|© 2026 Soccer Chess. Tous droits réservés.
+153|Page d'accueil de Soccer Chess
+154|Menu principal
+156|Logo de Soccer Chess
+157|Écrivez la situation ici
+158|Les deux facettes du jeu
+159|Ouvrir le terrain en grand format
+160|Terrain de Soccer Chess : terrain de football quadrillé de 30 colonnes et 40 rangées
+161|Échauffement
+162|D'abord, faisons connaissance.
+163|Votre tranche d'âge ?
+164|12 ans et moins
+165|45 ans et plus
+166|Combien de matchs avez-vous joués ?
+167|7 ou plus
+168|À combien avez-vous joué ?
+169|2 personnes
+170|3–4 personnes
+171|5 ou plus
+172|Votre rapport aux jeux de société ?
+173|J'y joue souvent
+174|De temps en temps
+175|Rarement
+176|Et au football ?
+177|Je joue et je regarde
+178|Je regarde seulement
+179|Peu d'intérêt
+180|Règles
+181|Comment s'est passé l'apprentissage du jeu ?
+182|Apprendre les règles, c'était comment ?
+183|Très facile
+184|Facile
+185|Moyen
+186|Difficile
+187|Très difficile
+188|Combien de temps pour comprendre les règles ?
+189|Moins de 5 minutes
+190|5–15 minutes
+191|15–30 minutes
+192|Plus de 30 minutes
+193|Où avez-vous appris les règles ?
+194|Sur ce site
+195|Dans les règles écrites
+196|Quelqu'un me les a expliquées
+197|En jouant
+198|Y a-t-il eu des désaccords sur les règles pendant le match ?
+199|Jamais
+200|Une ou deux fois
+201|Souvent
+202|Calculer qui a le ballon (compter les cases), c'était comment ?
+203|Facile et rapide
+204|Correct
+205|Ça ralentit le jeu
+206|Déroutant
+207|Sur le terrain
+208|Le match lui-même.
+209|Avec combien de tours de coups avez-vous joué ?
+210|1 tour
+211|2 tours
+212|3 ou plus
+213|Combien de temps a duré un match environ ?
+214|Moins de 15 minutes
+215|30–60 minutes
+216|Plus d'une heure
+217|Que pensez-vous de la durée du match ?
+218|Courte
+219|Juste comme il faut
+220|Longue
+221|Frapper le ballon, c'était comment ?
+222|Difficile mais amusant
+223|Trop facile
+224|Qu'est-ce qui a le plus pesé dans le match ?
+225|Équilibré
+226|Adresse de frappe
+227|Quelles règles optionnelles avez-vous essayées ?
+228|Aucune
+229|Que pensez-vous de la qualité du terrain, des pions, du ballon et du gardien ?
+230|Très bonne
+231|Bonne
+232|Faible
+233|Depuis les tribunes
+234|Votre impression générale.
+235|Qu'avez-vous le plus aimé ?
+236|Élaborer une stratégie
+237|Frapper le ballon
+238|Marquer des buts
+239|Contrarier le plan adverse
+240|La compétition entre amis
+241|Les cartes des footballeurs et leurs valeurs
+242|Quelle note sur 10 donnez-vous à Soccer Chess ?
+243|Rejoueriez-vous ?
+244|Absolument
+245|Probablement
+246|Pas sûr
+247|Je ne pense pas
+248|Le recommanderiez-vous à un ami ?
+249|Peut-être
+250|Non
+251|Coup de sifflet final
+252|Dernières questions avant la mise en vente.
+253|L'achèteriez-vous s'il était mis en vente ?
+254|Je l'achèterais tout de suite
+255|Ça dépend du prix
+256|Je l'achèterais pour l'offrir
+257|Je ne l'achèterais pas
+258|Selon vous, quel serait un prix raisonnable ? (livres turques)
+259|Ce site a-t-il suffi pour comprendre les règles ?
+260|Oui, c'était suffisant
+261|En partie
+262|Une vidéo serait mieux
+263|Envoi trop rapide. Pouvez-vous réessayer dans une minute ?
+264|Échec de l'envoi. Pouvez-vous vérifier votre connexion et réessayer ?
+265|Plusieurs choix possibles
+266|ex. 2500
+268|répondues
+269|Environ 2 minutes. Aucune question n'est obligatoire ; cochez ce qui vous correspond et passez le reste.
+270|Envoyer les réponses et passer aux avis et suggestions détaillés
+271|Pouvez-vous répondre à au moins une question avant d'envoyer ?
+272|Envoi en cours…
+273|Votre nom ou un moyen de vous joindre, si vous le souhaitez
+274|Que changeriez-vous ? Quelle règle vous a dérouté ? Tout ce qui vous vient à l'esprit nous est utile.
+275|Envoyer
+276|Terminer sans écrire
+277|Vos réponses sont bien arrivées
+278|Avis et suggestions détaillés
+279|Les options ne disent pas tout. Écrivez avec vos mots votre idée pour améliorer le jeu, un problème rencontré ou ce qui vous a plu.
+280|Votre avis et vos suggestions
+281|Nom / contact (facultatif)
+282|Pouvez-vous écrire quelques phrases à envoyer ? Si vous préférez ne rien écrire, choisissez "Terminer sans écrire".
+283|Terminé
+284|Merci, vous êtes l'homme du match.
+285|Nous avons bien reçu vos réponses et votre avis. Vous aurez votre part dans la version finale de Soccer Chess.
+286|Nous avons bien reçu vos réponses. Vous aurez votre part dans la version finale de Soccer Chess.
+287|Vous
+288|Ajoutez des précisions ou posez une nouvelle question
+289|Pouvez-vous décrire la situation en quelques mots ?
+290|L'Arbitre IA décide…
+291|Question posée trop vite. Pouvez-vous réessayer dans une minute ?
+292|L'Arbitre IA ne peut pas répondre pour le moment.
+293|Impossible de joindre l'Arbitre IA.
+296|Effacer la conversation

@@ -80,203 +80,205 @@
 88|En tu turno, en cuanto mueves una ficha debes hacer tu jugada con esa ficha; ya no puedes usar tu jugada con otra.
 89|Di la casilla de salida
 90|El jugador que mueve una ficha para una jugada o un golpeo dice en voz alta la casilla de salida de la ficha (por ejemplo «K-14»). Como el campo tiene tantas casillas, así no se olvida la posición anterior si hay que repetir el conteo o devolver la ficha a su sitio tras el golpeo.
-91|Una sola conducción
-92|Sea cual sea el número de rondas de jugadas, el futbolista que tiene el balón solo puede conducir 1 vez durante las rondas de jugadas entre dos golpeos. Tras un golpeo, el futbolista que reciba el balón también puede conducir 1 vez; si el mismo futbolista vuelve a tener el balón tras otro golpeo, recupera ese derecho.
-93|Prohibido mover el campo
-94|Mover el campo a propósito para estropear la jugada o el golpeo del rival está terminantemente prohibido. El jugador que lo haga pierde el partido por incomparecencia y el partido termina.
-95|No se tocan fichas fuera de la jugada
-96|En tu turno, aparte de la jugada que haces, no puedes mover ninguna ficha del campo, porteros incluidos. La única excepción: si la ficha que has jugado no queda bien dentro de la casilla al colocarla, puedes ajustarla dentro de la casilla con el conocimiento y el consentimiento del rival. Colocar al portero con la varilla antes de un tiro queda fuera de esta regla.
-97|Ficha mal colocada en la casilla
-98|Si una ficha queda entre dos casillas, avisa al rival en esa misma jugada y haz que la coloque en la casilla correcta. Si ha pasado el tiempo y ya no está claro en qué casilla está una ficha, su dueño decide en qué casilla se encuentra.
-107|El que golpea
-108|El futbolista que realizó el golpeo no puede recuperar el balón aunque sea el más cercano; no se tiene en cuenta en el cálculo.
-109|Balón fuera
-110|Si el balón sale del campo, el jugador rival más cercano al punto por donde salió pasa a poseerlo y el balón se coloca en su casilla. Aunque el balón salga tras golpear a un rival, se considera que salió del equipo que golpeó.
-111|Portero
-112|Al calcular la posesión, se supone que el portero está en la casilla del área pequeña del lado más cercano al balón y su distancia se cuenta desde esa casilla. Si con este cálculo la posesión corresponde al portero, el balón pasa a su compañero más cercano y se coloca en la casilla de este.
-113|Tiros y manejo del portero
-114|Quien decide tirar a puerta debe avisar al rival antes del golpeo. El rival coloca al portero en la posición que quiera con la varilla que tiene detrás; desde que suelta la varilla no puede volver a tocarlo y el portero se queda donde está. A diferencia del futbolín, no se gira ni se mueve al portero durante el tiro: primero se coloca el portero y después se tira.
-115|Decisiones de línea
-116|Para decidir gol o balón fuera, todo el balón debe haber cruzado la línea: visto desde arriba, no debe tocarla.
-117|Reglas opcionales
-118|Son opcionales. Los equipos deben acordar antes del partido cuáles se aplican.
-119|Robo de balón
-120|Estrategia +
-121|Si un jugador del equipo sin balón puede llegar con su poder de posicionamiento a la casilla del rival que lo posee y tiene mayor habilidad general, roba el balón y hace su jugada empezando desde cualquier casilla contigua a aquella donde lo robó.
-122|Si su habilidad general es menor, se suman +3 a la habilidad general por cada unidad de posicionamiento que le sobre tras llegar al rival. Ejemplo: un futbolista con poder de posicionamiento 5 y habilidad 80 que llega al rival en la 3.ª casilla cuenta como 86.
-123|Si tras el cálculo las habilidades son iguales, el intento fracasa y la jugada se repite.
-124|Realza el pensamiento estratégico y aritmético; resta fluidez porque las jugadas son más lentas.
-125|Sin gol desde campo propio
-126|Fluidez +
-127|Si el jugador que tiene el balón golpea desde detrás de la línea de medio campo, el gol no vale y el golpeo se repite.
-128|Reduce las veces que el balón sale del campo y da fluidez al juego; hace más difícil marcar.
-129|Fuera de juego
-130|Realismo +
-131|Si un jugador del equipo que golpea está 1 o más casillas por delante de la fila del último jugador rival, no se le tiene en cuenta al calcular la posesión.
-132|Reduce el número de goles y ofrece un partido más realista.
-133|Saque de banda nuestro
-134|Si el balón golpea a un jugador y sale por la línea de banda, el saque es para el rival del equipo al que golpeó. El balón se deja en la casilla del jugador del equipo beneficiado más cercano al punto de salida.
-135|Puede provocar discusiones de «tocó / no tocó» entre los equipos.
-136|Tres córners, un penalti
-137|Ataque +
-138|Si el balón golpea a un jugador rival y sale por la línea de fondo, cuenta como córner; los córners no se sacan y con 3 córners se gana 1 penalti.
-139|Durante el penalti, los defensores situados delante de la portería se retiran temporalmente y se vuelven a colocar en las mismas casillas tras el golpeo.
-140|Las cartas especiales cuentan
-141|Colección
-142|Las cartas especiales, que solo pueden tener quienes completan la colección, entran en el juego y dan ventaja a su dueño.
-143|El partido es más justo si ambos lados tienen estas cartas.
-144|Requisito de pases
-145|Antes de empezar, los equipos acuerdan un número x. Para ganar el derecho a tirar a puerta, un equipo debe completar al menos x pases precisos seguidos sin perder el balón.
-146|El número x se fija de mutuo acuerdo.
-147|02 — Opiniones
-148|Si has jugado la versión de prueba, tus opiniones darán forma al juego final.
-149|Para rellenar la encuesta, JavaScript debe estar activado en tu navegador.
-150|© 2026 Soccer Chess. Todos los derechos reservados.
-151|Página de inicio de Soccer Chess
-152|Menú principal
-154|Logotipo de Soccer Chess
-155|Escribe aquí la situación
-156|Las dos caras del juego
-157|Abrir el campo a tamaño completo
-158|Campo de Soccer Chess: campo de fútbol cuadriculado de 30 columnas y 40 filas
-159|Calentamiento
-160|Primero, queremos conocerte.
-161|¿Tu franja de edad?
-162|12 o menos
-163|45 o más
-164|¿Cuántos partidos has jugado?
-165|7 o más
-166|¿Cuántas personas jugasteis?
-167|2 personas
-168|3–4 personas
-169|5 o más
-170|¿Qué tal te llevas con los juegos de mesa?
-171|Juego a menudo
-172|De vez en cuando
-173|Rara vez
-174|¿Y con el fútbol?
-175|Juego y lo veo
-176|Solo lo veo
-177|No me interesa mucho
-178|Reglas
-179|¿Cómo fue aprender el juego?
-180|¿Cómo fue aprender las reglas?
-181|Muy fácil
-182|Fácil
-183|Normal
-184|Difícil
-185|Muy difícil
-186|¿Cuánto tardaste en entender las reglas?
-187|Menos de 5 minutos
-188|5–15 minutos
-189|15–30 minutos
-190|Más de 30 minutos
-191|¿Dónde aprendiste las reglas?
-192|En este sitio
-193|En las reglas escritas
-194|Me las explicaron
-195|Las fuimos descubriendo al jugar
-196|¿Hubo desacuerdos sobre las reglas durante el partido?
-197|Nunca
-198|Una o dos veces
-199|A menudo
-200|¿Cómo fue calcular quién tiene el balón (contar casillas)?
-201|Fácil y rápido
-202|Aceptable
-203|Ralentiza el juego
-204|Confuso
-205|En el campo
-206|El partido en sí.
-207|¿Con cuántas rondas de jugadas jugasteis?
-208|1 ronda
-209|2 rondas
-210|3 o más
-211|¿Cuánto duró un partido aproximadamente?
-212|Menos de 15 minutos
-213|30–60 minutos
-214|Más de 1 hora
-215|¿Qué te pareció la duración del partido?
-216|Corta
-217|En su punto
-218|Larga
-219|¿Cómo fue golpear el balón?
-220|Difícil pero divertido
-221|Demasiado fácil
-222|¿Qué pesó más en el partido?
-223|Equilibrado
-224|Habilidad de golpeo
-225|¿Qué reglas opcionales probasteis?
-226|Ninguna
-227|¿Qué tal la calidad del campo, las fichas, el balón y el portero?
-228|Muy buena
-229|Buena
-230|Floja
-231|Desde la grada
-232|Tu impresión general.
-233|¿Qué te gustó más?
-234|Planear la estrategia
-235|Golpear el balón
-236|Marcar goles
-237|Arruinar el plan del rival
-238|Competir con amigos
-239|Las cartas de futbolista y sus valores
-240|¿Qué nota le das a Soccer Chess sobre 10?
-241|¿Volverías a jugar?
-242|Sin duda
-243|Probablemente
-244|No estoy seguro
-245|No creo
-246|¿Se lo recomendarías a un amigo?
-247|Quizá
-248|No
-249|Pitido final
-250|Últimas preguntas antes del lanzamiento.
-251|¿Lo comprarías si saliera a la venta?
-252|Lo compraría enseguida
-253|Depende del precio
-254|Lo compraría para regalar
-255|No lo compraría
-256|¿Qué precio te parecería razonable? (liras turcas)
-257|¿Te bastó este sitio para entender las reglas?
-258|Sí, fue suficiente
-259|En parte
-260|Con un vídeo sería mejor
-261|Se envió demasiado rápido. ¿Puedes intentarlo de nuevo en un minuto?
-262|No se pudo enviar. ¿Puedes revisar tu conexión e intentarlo de nuevo?
-263|Puedes elegir más de una
-264|p. ej. 2500
-266|respondidas
-267|Lleva unos 2 minutos. Ninguna pregunta es obligatoria; marca lo que te encaje y salta el resto.
-268|Enviar respuestas y pasar a opiniones y sugerencias detalladas
-269|¿Puedes responder al menos una pregunta antes de enviar?
-270|Enviando…
-271|Tu nombre o una forma de contactarte, si quieres
-272|¿Qué cambiarías? ¿Qué regla te confundió? Todo lo que se te ocurra nos sirve.
-273|Enviar
-274|Terminar sin escribir
-275|Tus respuestas han llegado
-276|Opiniones y sugerencias detalladas
-277|Las opciones no lo cuentan todo. Escribe con tus palabras tu idea para mejorar el juego, el problema que tuviste o lo que te gustó.
-278|Tu opinión y sugerencias
-279|Nombre / contacto (opcional)
-280|¿Puedes escribir unas frases para enviar? Si prefieres no escribir, elige "Terminar sin escribir".
-281|Completado
-282|Gracias, eres el jugador del partido.
-283|Hemos recibido tus respuestas y tu opinión. Tendrás tu parte en la versión final de Soccer Chess.
-284|Hemos recibido tus respuestas. Tendrás tu parte en la versión final de Soccer Chess.
-285|Tú
-286|Añade detalles o haz una nueva pregunta
-287|¿Puedes describir la situación en pocas palabras?
-288|El Árbitro IA está decidiendo…
-289|Preguntaste demasiado rápido. ¿Puedes intentarlo de nuevo en un minuto?
-290|El Árbitro IA no puede responder ahora.
-291|No se pudo contactar con el Árbitro IA.
-294|Borrar conversación
-99|Sanción de la infracción: penalti
-100|Si un jugador mueve una ficha fuera de su turno para sacar ventaja, el rival gana un penalti. En el penalti, las fichas situadas delante de la portería dentro del área se retiran temporalmente del campo, cuidando de no olvidar sus casillas, y se vuelven a colocar justo después del golpeo.
-101|Las rondas deben completarse antes de golpear
-102|Nadie puede golpear antes de completar el número de rondas de jugadas acordado. Si encuentras un buen ángulo de tiro o de pase antes de que terminen las rondas, pregunta al rival: si acepta, golpeas en ese momento; si no, las jugadas continúan hasta completar las rondas y el golpeo se hace después.
-103|Gol marcado sin avisar
-104|El gol marcado sin avisar al rival de que se va a tirar, sea a propósito o por error, no vale. Se actúa como si el balón hubiera salido: el compañero más cercano al portero de la portería donde se marcó pasa a tener el balón, que se coloca en su casilla.
-105|Después de un gol
-106|Tras cada gol, el juego se reanuda desde el jugador del equipo que lo encajó más cercano al punto central.
+91|Colocar el balón dentro de su casilla
+92|Si la ficha del jugador que tiene el balón toca la casilla donde está el balón, antes del golpeo puede colocar el balón en cualquier punto de esa casilla y golpear desde allí. El balón no puede llevarse a otra casilla; colocarlo con la mano no cuenta como golpeo.
+93|Una sola conducción
+94|Sea cual sea el número de rondas de jugadas, el futbolista que tiene el balón solo puede conducir 1 vez durante las rondas de jugadas entre dos golpeos. Tras un golpeo, el futbolista que reciba el balón también puede conducir 1 vez; si el mismo futbolista vuelve a tener el balón tras otro golpeo, recupera ese derecho.
+95|Prohibido mover el campo
+96|Mover el campo a propósito para estropear la jugada o el golpeo del rival está terminantemente prohibido. El jugador que lo haga pierde el partido por incomparecencia y el partido termina.
+97|No se tocan fichas fuera de la jugada
+98|En tu turno, aparte de la jugada que haces, no puedes mover ninguna ficha del campo, porteros incluidos. La única excepción: si la ficha que has jugado no queda bien dentro de la casilla al colocarla, puedes ajustarla dentro de la casilla con el conocimiento y el consentimiento del rival. Colocar al portero con la varilla antes de un tiro queda fuera de esta regla.
+99|Ficha mal colocada en la casilla
+100|Si una ficha queda entre dos casillas, avisa al rival en esa misma jugada y haz que la coloque en la casilla correcta. Si ha pasado el tiempo y ya no está claro en qué casilla está una ficha, su dueño decide en qué casilla se encuentra.
+101|Sanción de la infracción: penalti
+102|Si un jugador mueve una ficha fuera de su turno para sacar ventaja, el rival gana un penalti. En el penalti, las fichas situadas delante de la portería dentro del área se retiran temporalmente del campo, cuidando de no olvidar sus casillas, y se vuelven a colocar justo después del golpeo.
+103|Las rondas deben completarse antes de golpear
+104|Nadie puede golpear antes de completar el número de rondas de jugadas acordado. Si encuentras un buen ángulo de tiro o de pase antes de que terminen las rondas, pregunta al rival: si acepta, golpeas en ese momento; si no, las jugadas continúan hasta completar las rondas y el golpeo se hace después.
+105|Gol marcado sin avisar
+106|El gol marcado sin avisar al rival de que se va a tirar, sea a propósito o por error, no vale. Se actúa como si el balón hubiera salido: el compañero más cercano al portero de la portería donde se marcó pasa a tener el balón, que se coloca en su casilla.
+107|Después de un gol
+108|Tras cada gol, el juego se reanuda desde el jugador del equipo que lo encajó más cercano al punto central.
+109|El que golpea
+110|El futbolista que realizó el golpeo no puede recuperar el balón aunque sea el más cercano; no se tiene en cuenta en el cálculo.
+111|Balón fuera
+112|Si el balón sale del campo, el jugador rival más cercano al punto por donde salió pasa a poseerlo y el balón se coloca en su casilla. Aunque el balón salga tras golpear a un rival, se considera que salió del equipo que golpeó.
+113|Portero
+114|Al calcular la posesión, se supone que el portero está en la casilla del área pequeña del lado más cercano al balón y su distancia se cuenta desde esa casilla. Si con este cálculo la posesión corresponde al portero, el balón pasa a su compañero más cercano y se coloca en la casilla de este.
+115|Tiros y manejo del portero
+116|Quien decide tirar a puerta debe avisar al rival antes del golpeo. El rival coloca al portero en la posición que quiera con la varilla que tiene detrás; desde que suelta la varilla no puede volver a tocarlo y el portero se queda donde está. A diferencia del futbolín, no se gira ni se mueve al portero durante el tiro: primero se coloca el portero y después se tira.
+117|Decisiones de línea
+118|Para decidir gol o balón fuera, todo el balón debe haber cruzado la línea: visto desde arriba, no debe tocarla.
+119|Reglas opcionales
+120|Son opcionales. Los equipos deben acordar antes del partido cuáles se aplican.
+121|Robo de balón
+122|Estrategia +
+123|Si un jugador del equipo sin balón puede llegar con su poder de posicionamiento a la casilla del rival que lo posee y tiene mayor habilidad general, roba el balón y hace su jugada empezando desde cualquier casilla contigua a aquella donde lo robó.
+124|Si su habilidad general es menor, se suman +3 a la habilidad general por cada unidad de posicionamiento que le sobre tras llegar al rival. Ejemplo: un futbolista con poder de posicionamiento 5 y habilidad 80 que llega al rival en la 3.ª casilla cuenta como 86.
+125|Si tras el cálculo las habilidades son iguales, el intento fracasa y la jugada se repite.
+126|Realza el pensamiento estratégico y aritmético; resta fluidez porque las jugadas son más lentas.
+127|Sin gol desde campo propio
+128|Fluidez +
+129|Si el jugador que tiene el balón golpea desde detrás de la línea de medio campo, el gol no vale y el golpeo se repite.
+130|Reduce las veces que el balón sale del campo y da fluidez al juego; hace más difícil marcar.
+131|Fuera de juego
+132|Realismo +
+133|Si un jugador del equipo que golpea está 1 o más casillas por delante de la fila del último jugador rival, no se le tiene en cuenta al calcular la posesión.
+134|Reduce el número de goles y ofrece un partido más realista.
+135|Saque de banda nuestro
+136|Si el balón golpea a un jugador y sale por la línea de banda, el saque es para el rival del equipo al que golpeó. El balón se deja en la casilla del jugador del equipo beneficiado más cercano al punto de salida.
+137|Puede provocar discusiones de «tocó / no tocó» entre los equipos.
+138|Tres córners, un penalti
+139|Ataque +
+140|Si el balón golpea a un jugador rival y sale por la línea de fondo, cuenta como córner; los córners no se sacan y con 3 córners se gana 1 penalti.
+141|Durante el penalti, los defensores situados delante de la portería se retiran temporalmente y se vuelven a colocar en las mismas casillas tras el golpeo.
+142|Las cartas especiales cuentan
+143|Colección
+144|Las cartas especiales, que solo pueden tener quienes completan la colección, entran en el juego y dan ventaja a su dueño.
+145|El partido es más justo si ambos lados tienen estas cartas.
+146|Requisito de pases
+147|Antes de empezar, los equipos acuerdan un número x. Para ganar el derecho a tirar a puerta, un equipo debe completar al menos x pases precisos seguidos sin perder el balón.
+148|El número x se fija de mutuo acuerdo.
+149|02 — Opiniones
+150|Si has jugado la versión de prueba, tus opiniones darán forma al juego final.
+151|Para rellenar la encuesta, JavaScript debe estar activado en tu navegador.
+152|© 2026 Soccer Chess. Todos los derechos reservados.
+153|Página de inicio de Soccer Chess
+154|Menú principal
+156|Logotipo de Soccer Chess
+157|Escribe aquí la situación
+158|Las dos caras del juego
+159|Abrir el campo a tamaño completo
+160|Campo de Soccer Chess: campo de fútbol cuadriculado de 30 columnas y 40 filas
+161|Calentamiento
+162|Primero, queremos conocerte.
+163|¿Tu franja de edad?
+164|12 o menos
+165|45 o más
+166|¿Cuántos partidos has jugado?
+167|7 o más
+168|¿Cuántas personas jugasteis?
+169|2 personas
+170|3–4 personas
+171|5 o más
+172|¿Qué tal te llevas con los juegos de mesa?
+173|Juego a menudo
+174|De vez en cuando
+175|Rara vez
+176|¿Y con el fútbol?
+177|Juego y lo veo
+178|Solo lo veo
+179|No me interesa mucho
+180|Reglas
+181|¿Cómo fue aprender el juego?
+182|¿Cómo fue aprender las reglas?
+183|Muy fácil
+184|Fácil
+185|Normal
+186|Difícil
+187|Muy difícil
+188|¿Cuánto tardaste en entender las reglas?
+189|Menos de 5 minutos
+190|5–15 minutos
+191|15–30 minutos
+192|Más de 30 minutos
+193|¿Dónde aprendiste las reglas?
+194|En este sitio
+195|En las reglas escritas
+196|Me las explicaron
+197|Las fuimos descubriendo al jugar
+198|¿Hubo desacuerdos sobre las reglas durante el partido?
+199|Nunca
+200|Una o dos veces
+201|A menudo
+202|¿Cómo fue calcular quién tiene el balón (contar casillas)?
+203|Fácil y rápido
+204|Aceptable
+205|Ralentiza el juego
+206|Confuso
+207|En el campo
+208|El partido en sí.
+209|¿Con cuántas rondas de jugadas jugasteis?
+210|1 ronda
+211|2 rondas
+212|3 o más
+213|¿Cuánto duró un partido aproximadamente?
+214|Menos de 15 minutos
+215|30–60 minutos
+216|Más de 1 hora
+217|¿Qué te pareció la duración del partido?
+218|Corta
+219|En su punto
+220|Larga
+221|¿Cómo fue golpear el balón?
+222|Difícil pero divertido
+223|Demasiado fácil
+224|¿Qué pesó más en el partido?
+225|Equilibrado
+226|Habilidad de golpeo
+227|¿Qué reglas opcionales probasteis?
+228|Ninguna
+229|¿Qué tal la calidad del campo, las fichas, el balón y el portero?
+230|Muy buena
+231|Buena
+232|Floja
+233|Desde la grada
+234|Tu impresión general.
+235|¿Qué te gustó más?
+236|Planear la estrategia
+237|Golpear el balón
+238|Marcar goles
+239|Arruinar el plan del rival
+240|Competir con amigos
+241|Las cartas de futbolista y sus valores
+242|¿Qué nota le das a Soccer Chess sobre 10?
+243|¿Volverías a jugar?
+244|Sin duda
+245|Probablemente
+246|No estoy seguro
+247|No creo
+248|¿Se lo recomendarías a un amigo?
+249|Quizá
+250|No
+251|Pitido final
+252|Últimas preguntas antes del lanzamiento.
+253|¿Lo comprarías si saliera a la venta?
+254|Lo compraría enseguida
+255|Depende del precio
+256|Lo compraría para regalar
+257|No lo compraría
+258|¿Qué precio te parecería razonable? (liras turcas)
+259|¿Te bastó este sitio para entender las reglas?
+260|Sí, fue suficiente
+261|En parte
+262|Con un vídeo sería mejor
+263|Se envió demasiado rápido. ¿Puedes intentarlo de nuevo en un minuto?
+264|No se pudo enviar. ¿Puedes revisar tu conexión e intentarlo de nuevo?
+265|Puedes elegir más de una
+266|p. ej. 2500
+268|respondidas
+269|Lleva unos 2 minutos. Ninguna pregunta es obligatoria; marca lo que te encaje y salta el resto.
+270|Enviar respuestas y pasar a opiniones y sugerencias detalladas
+271|¿Puedes responder al menos una pregunta antes de enviar?
+272|Enviando…
+273|Tu nombre o una forma de contactarte, si quieres
+274|¿Qué cambiarías? ¿Qué regla te confundió? Todo lo que se te ocurra nos sirve.
+275|Enviar
+276|Terminar sin escribir
+277|Tus respuestas han llegado
+278|Opiniones y sugerencias detalladas
+279|Las opciones no lo cuentan todo. Escribe con tus palabras tu idea para mejorar el juego, el problema que tuviste o lo que te gustó.
+280|Tu opinión y sugerencias
+281|Nombre / contacto (opcional)
+282|¿Puedes escribir unas frases para enviar? Si prefieres no escribir, elige "Terminar sin escribir".
+283|Completado
+284|Gracias, eres el jugador del partido.
+285|Hemos recibido tus respuestas y tu opinión. Tendrás tu parte en la versión final de Soccer Chess.
+286|Hemos recibido tus respuestas. Tendrás tu parte en la versión final de Soccer Chess.
+287|Tú
+288|Añade detalles o haz una nueva pregunta
+289|¿Puedes describir la situación en pocas palabras?
+290|El Árbitro IA está decidiendo…
+291|Preguntaste demasiado rápido. ¿Puedes intentarlo de nuevo en un minuto?
+292|El Árbitro IA no puede responder ahora.
+293|No se pudo contactar con el Árbitro IA.
+296|Borrar conversación

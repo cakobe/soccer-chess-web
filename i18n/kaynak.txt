@@ -89,207 +89,209 @@
 88|Hamle sırası sizdeyken bir piyonu hareket ettirdiğiniz anda hamlenizi o piyonla yapmak zorundasınız; hamle hakkınızı artık başka bir piyonla kullanamazsınız.
 89|Başlangıç karesini söyleyin
 90|Hamle ya da vuruş için bir piyonu yerinden oynatan oyuncu, piyonun başlangıç karesini yüksek sesle söyler (örneğin “K-14”). Sahada çok fazla kare olduğu için, sayımın tekrarlanması ya da piyonun vuruştan sonra yerine konması gerektiğinde eski konum böylece unutulmaz.
-91|Top sürme tek sefer
-92|Hamle turu sayısı kaç olursa olsun, iki vuruş arasındaki hamle turları boyunca topa sahip futbolcu yalnızca 1 kez top sürebilir. Vuruştan sonra top hangi futbolcuya geçerse o da 1 kez top sürebilir; aynı futbolcu başka bir vuruştan sonra topa yeniden sahip olursa hakkı yenilenir.
-93|Sahayı oynatmak yasak
-94|Rakibin hamlesini ya da vuruşunu bozmak için oyun sahasını kasten hareket ettirmek kesinlikle yasaktır. Bunu yapan oyuncu hükmen mağlup sayılır ve maç biter.
-95|Hamle dışında piyona dokunulmaz
-96|Sıra sizdeyken yaptığınız hamle dışında, kaleciler de dahil sahadaki hiçbir piyonu hareket ettiremezsiniz. Tek istisna: oynadığınız piyon yerine konurken kareye tam oturmadıysa, rakibinizin bilgisi ve rızasıyla karenin içine düzeltebilirsiniz. Şut öncesinde kalecinin çubukla konumlandırılması bu kuralın dışındadır.
-97|Kareye tam oturmayan piyon
-98|Bir piyon iki karenin ortasında duruyorsa, rakibinizi o hamlede uyarın ve piyonu doğru kareye yerleştirmesini sağlayın. Üzerinden zaman geçtikten sonra hangi karede olduğu anlaşılmayan piyonun karesine, piyonun sahibi karar verir.
-99|İhlalin cezası: penaltı
-100|Kendine avantaj sağlamak için hamle sırası dışında piyon oynatan oyuncunun rakibi penaltı kazanır. Penaltıda ceza sahasında kale önünde duran piyonlar, kareleri unutulmayacak şekilde geçici olarak saha dışına alınır ve vuruştan hemen sonra eski yerlerine konur.
-101|Vuruş için turlar dolmalı
-102|Anlaşılan hamle turu sayısı dolmadan kimse vuruş yapamaz. Turlar bitmeden iyi bir şut ya da pas açısı yakalarsanız rakibinize sorun: kabul ederse vuruşu hemen yaparsınız, kabul etmezse turlar tamamlanana kadar hamleler sürer ve vuruş ondan sonra yapılır.
-103|Haber verilmeden atılan gol
-104|Şut çekeceğini rakibine bildirmeden, bilerek ya da yanlışlıkla atılan gol geçersizdir. Top auta çıkmış gibi işlem yapılır: gol atılan kalenin kalecisine en yakın takım arkadaşı topa sahip olur ve top onun karesine alınır.
-105|Golden sonra
-106|Her golden sonra oyun, golü yiyen takımın santra noktasına en yakın oyuncusundan yeniden başlar.
-107|Vuran oyuncu
-108|Vuruşu yapan futbolcu topa en yakın olsa bile tekrar sahip olamaz; hesaplamada yok sayılır.
-109|Top dışarıda
-110|Top saha dışına çıkarsa, çıktığı yere en yakın rakip oyuncu topa sahip olur ve top onun karesine alınır. Top rakibe çarpıp çıksa dahi vuruşu yapan takımdan çıkmış sayılır.
-111|Kaleci
-112|Topun sahibi hesaplanırken kaleci, altıpasın içinde topa yakın olan taraftaki karede duruyormuş gibi varsayılır ve yakınlığı o kareden sayılır. Bu hesapla topa sahip olma hakkı kaleciye çıkarsa, kaleciye en yakın takım arkadaşı topa sahip olur ve top onun karesine alınır.
-113|Şut ve kaleci yönetimi
-114|Kaleye şut çekmeye karar veren oyuncu, vuruştan önce bunu rakibine bildirmek zorundadır. Rakip, kaleciyi arkasındaki çubukla istediği pozisyona getirir; çubuğu bıraktığı andan itibaren kaleciye tekrar müdahale edemez ve kaleci olduğu yerde kalır. Langırttaki gibi şut anında kaleciyi çevirmek ya da oynatmak yoktur: kaleci önceden konumlandırılır, şut sonra çekilir.
-115|Çizgi kararı
-116|Gol ve dışarı kararlarında topun tamamının çizgiyi geçmesi gerekir: izdüşümü çizgiye temas etmemelidir.
-117|Opsiyonel kurallar
-118|İsteğe bağlıdır. Hangilerinin uygulanacağı konusunda maç başlamadan önce anlaşılmış olmalıdır.
-119|Top Kapma
-120|Strateji +
-121|Topa sahip olmayan takımın bir oyuncusu, pozisyon alma gücüyle topa sahip rakibin karesine ulaşabiliyorsa ve genel becerisi daha yüksekse topu kapar; hamlesini, topu kaptığı karenin bitişiğindeki herhangi bir kareden başlayarak yapar.
-122|Genel becerisi düşükse, rakibe ulaştıktan sonra artan her pozisyon alma birimi için genel beceriye +3 eklenir. Örnek: pozisyon alma gücü 5 olan ve rakibine 3. karede ulaşan 80 becerili futbolcu 86 sayılır.
-123|Hesap sonunda beceriler eşitse girişim başarısızdır ve hamle baştan yapılır.
-124|Stratejik ve aritmetik düşünmeyi öne çıkarır; hamleler yavaşladığı için akıcılığı düşürür.
-125|Yarı Saha Gerisi Gol Yok
-126|Akıcılık +
-127|Topa sahip olan oyuncu orta saha çizgisinin gerisindeyken vuruş yaparsa gol olsa bile sayılmaz ve vuruş tekrarlanır.
-128|Topun dışarı çıkma oranını azaltır, oyunu akıcılaştırır; gol atmayı zorlaştırır.
-129|Ofsayt
-130|Gerçekçilik +
-131|Vuruşu yapan takımın bir oyuncusu, en gerideki rakip oyuncunun bulunduğu kare sırasından 1 veya daha fazla kare öndeyse topa sahip olma hesaplamasında dikkate alınmaz.
-132|Gol sayısını düşürür, daha gerçekçi bir maç sunar.
-133|Taç Bizim
-134|Top bir oyuncuya çarpıp taç çizgisinden çıkarsa taç, topun çarptığı takımın rakibinin olur. Top, taç hakkını kazanan takımın çıkış noktasına en yakın oyuncusunun karesine bırakılır.
-135|Takımlar arasında “değdi / değmedi” anlaşmazlıklarına yol açabilir.
-136|Üç Korner Bir Penaltı
-137|Hücum +
-138|Top rakip oyuncuya çarpıp kale çizgisinden çıkarsa korner sayılır; korner kullanılmaz, 3 korner olunca 1 penaltı kazanılır.
-139|Penaltı sırasında kale önündeki savunma oyuncuları geçici olarak kaldırılır ve vuruştan sonra aynı karelere geri konur.
-140|Özel Kart Sayılır
-141|Koleksiyon
-142|Yalnızca koleksiyonu tamamlayanların sahip olabildiği özel kartlar oyuna dahil edilir ve sahibine avantaj sağlar.
-143|İki tarafın da bu kartlara sahip olması daha adil bir maç sağlar.
-144|Pas Şartı
-145|Oyuna başlamadan önce takımlar bir x sayısı üzerinde anlaşır. Bir takımın kaleye şut çekme hakkını elde edebilmesi için topu rakibe kaptırmadan art arda en az x isabetli pas yapması gerekir.
-146|x sayısı karşılıklı anlaşmayla belirlenir.
-147|02 — Geri Bildirim
-148|Deneme sürümünü oynadıysan görüşlerin oyunun son halini şekillendirecek.
-149|Anketi doldurmak için tarayıcında JavaScript açık olmalı.
-150|© 2026 Soccer Chess. Tüm hakları saklıdır.
-151|Soccer Chess ana sayfa
-152|Ana menü
-153|Dil / Language
-154|Soccer Chess logosu
-155|Durumu buraya yazın
-156|Oyunun iki yönü
-157|Sahayı büyük boyutta aç
-158|Soccer Chess sahası: 30 sütun ve 40 sıradan oluşan kareli futbol sahası
-159|Isınma turu
-160|Önce seni tanıyalım.
-161|Yaş aralığın?
-162|12 ve altı
-163|45 ve üzeri
-164|Kaç maç oynadın?
-165|7 ve üzeri
-166|Kaç kişiyle oynadınız?
-167|2 kişi
-168|3–4 kişi
-169|5 ve üzeri
-170|Masa oyunlarıyla aran nasıl?
-171|Sık oynarım
-172|Ara sıra
-173|Nadiren
-174|Futbolla aran nasıl?
-175|Oynarım ve izlerim
-176|Sadece izlerim
-177|Pek ilgim yok
-178|Kurallar
-179|Oyunu öğrenmek nasıl geçti?
-180|Kuralları öğrenmek nasıldı?
-181|Çok kolay
-182|Kolay
-183|Orta
-184|Zor
-185|Çok zor
-186|Kuralları kavraman ne kadar sürdü?
-187|5 dakikadan az
-188|5–15 dakika
-189|15–30 dakika
-190|30 dakikadan fazla
-191|Kuralları nereden öğrendin?
-192|Bu siteden
-193|Yazılı kural metninden
-194|Biri anlattı
-195|Oynarken çözdük
-196|Maç sırasında kural anlaşmazlığı yaşadınız mı?
-197|Hiç
-198|Bir iki kez
-199|Sık sık
-200|Topun kimde olduğunu hesaplamak (kare sayma) nasıldı?
-201|Kolay ve hızlı
-202|İdare eder
-203|Oyunu yavaşlatıyor
-204|Kafa karıştırıcı
-205|Sahada
-206|Maçın kendisi.
-207|Kaç hamle turuyla oynadınız?
-208|1 tur
-209|2 tur
-210|3 ve üzeri
-211|Bir maç yaklaşık ne kadar sürdü?
-212|15 dakikadan az
-213|30–60 dakika
-214|1 saatten fazla
-215|Maç süresi nasıl geldi?
-216|Kısa
-217|Tam kıvamında
-218|Uzun
-219|Vuruş yapmak nasıldı?
-220|Zor ama keyifli
-221|Fazla kolay
-222|Maçta hangisi daha ağır bastı?
-223|İkisi dengeli
-224|Vuruş becerisi
-225|Hangi opsiyonel kuralları denediniz?
-226|Hiçbirini
-227|Saha, piyonlar, top ve kalecinin kalitesi nasıldı?
-228|Çok iyi
-229|İyi
-230|Zayıf
-231|Tribünden yorum
-232|Genel izlenimin.
-233|En çok neyi sevdin?
-234|Strateji kurmak
-235|Vuruş yapmak
-236|Gol atmak
-237|Rakibin planını bozmak
-238|Arkadaşlarla rekabet
-239|Futbolcu kartları ve değerleri
-240|Soccer Chess'e 10 üzerinden kaç verirsin?
-241|Tekrar oynar mısın?
-242|Kesinlikle
-243|Muhtemelen
-244|Emin değilim
-245|Sanmıyorum
-246|Arkadaşına önerir misin?
-247|Belki
-248|Hayır
-249|Son düdük
-250|Piyasaya çıkmadan önce son sorular.
-251|Satışa çıksa alır mıydın?
-252|Hemen alırım
-253|Fiyatına bağlı
-254|Hediye olarak alırım
-255|Almam
-256|Sence makul fiyatı ne olmalı? (TL)
-257|Bu site kuralları anlamana yetti mi?
-258|Evet, yeterli
-259|Kısmen
-260|Video olsa daha iyi olurdu
-261|Çok hızlı gönderildi. Bir dakika sonra tekrar dener misin?
-262|Gönderilemedi. Bağlantını kontrol edip tekrar dener misin?
-263|Birden fazla seçebilirsin
-264|Örn. 2500
-265|TL
-266|yanıtlandı
-267|Yaklaşık 2 dakika sürer. Hiçbir soru zorunlu değil; aklına yatanları işaretle, gerisini geç.
-268|Yanıtları gönder ve detaylı görüş ve öneriye geç
-269|Göndermeden önce en az bir soruyu yanıtlar mısın?
-270|Gönderiliyor…
-271|İstersen adın ya da ulaşabileceğimiz bir adres
-272|Neyi değiştirirdin? Hangi kural kafanı karıştırdı? Aklına gelen her şey işimize yarar.
-273|Gönder
-274|Yazmadan bitir
-275|Yanıtların ulaştı
-276|Detaylı görüş ve öneri
-277|Seçenekler her şeyi anlatmaz. Oyunu daha iyi yapacak fikrini, yaşadığın sorunu ya da hoşuna gideni kendi cümlelerinle yaz.
-278|Görüş ve önerin
-279|Ad / iletişim (isteğe bağlı)
-280|Göndermek için birkaç cümle yazar mısın? Yazmak istemezsen "Yazmadan bitir" de.
-281|Tamamlandı
-282|Teşekkürler, maçın adamı sensin.
-283|Yanıtların ve görüşün bize ulaştı. Soccer Chess'in son hâlinde senin de payın olacak.
-284|Yanıtların bize ulaştı. Soccer Chess'in son hâlinde senin de payın olacak.
-285|Siz
-286|Ek bilgi verin ya da yeni bir soru sorun
-287|Durumu birkaç kelimeyle yazar mısın?
-288|AI Hakem karar veriyor…
-289|Çok hızlı soruldu. Bir dakika sonra tekrar dener misin?
-290|AI Hakem şu an yanıt veremiyor.
-291|AI Hakeme ulaşılamadı.
-292|(pointer: fine)
-293|Enter
-294|Sohbeti temizle
+91|Topu kare içinde yerleştirme
+92|Topa sahip olan oyuncu, futbolcu piyonu topun bulunduğu kareye temas ediyorsa, vuruştan önce topu o karenin içinde istediği yere koyup vuruşunu oradan yapabilir. Top başka bir kareye taşınamaz; topu elle yerleştirmek vuruş sayılmaz.
+93|Top sürme tek sefer
+94|Hamle turu sayısı kaç olursa olsun, iki vuruş arasındaki hamle turları boyunca topa sahip futbolcu yalnızca 1 kez top sürebilir. Vuruştan sonra top hangi futbolcuya geçerse o da 1 kez top sürebilir; aynı futbolcu başka bir vuruştan sonra topa yeniden sahip olursa hakkı yenilenir.
+95|Sahayı oynatmak yasak
+96|Rakibin hamlesini ya da vuruşunu bozmak için oyun sahasını kasten hareket ettirmek kesinlikle yasaktır. Bunu yapan oyuncu hükmen mağlup sayılır ve maç biter.
+97|Hamle dışında piyona dokunulmaz
+98|Sıra sizdeyken yaptığınız hamle dışında, kaleciler de dahil sahadaki hiçbir piyonu hareket ettiremezsiniz. Tek istisna: oynadığınız piyon yerine konurken kareye tam oturmadıysa, rakibinizin bilgisi ve rızasıyla karenin içine düzeltebilirsiniz. Şut öncesinde kalecinin çubukla konumlandırılması bu kuralın dışındadır.
+99|Kareye tam oturmayan piyon
+100|Bir piyon iki karenin ortasında duruyorsa, rakibinizi o hamlede uyarın ve piyonu doğru kareye yerleştirmesini sağlayın. Üzerinden zaman geçtikten sonra hangi karede olduğu anlaşılmayan piyonun karesine, piyonun sahibi karar verir.
+101|İhlalin cezası: penaltı
+102|Kendine avantaj sağlamak için hamle sırası dışında piyon oynatan oyuncunun rakibi penaltı kazanır. Penaltıda ceza sahasında kale önünde duran piyonlar, kareleri unutulmayacak şekilde geçici olarak saha dışına alınır ve vuruştan hemen sonra eski yerlerine konur.
+103|Vuruş için turlar dolmalı
+104|Anlaşılan hamle turu sayısı dolmadan kimse vuruş yapamaz. Turlar bitmeden iyi bir şut ya da pas açısı yakalarsanız rakibinize sorun: kabul ederse vuruşu hemen yaparsınız, kabul etmezse turlar tamamlanana kadar hamleler sürer ve vuruş ondan sonra yapılır.
+105|Haber verilmeden atılan gol
+106|Şut çekeceğini rakibine bildirmeden, bilerek ya da yanlışlıkla atılan gol geçersizdir. Top auta çıkmış gibi işlem yapılır: gol atılan kalenin kalecisine en yakın takım arkadaşı topa sahip olur ve top onun karesine alınır.
+107|Golden sonra
+108|Her golden sonra oyun, golü yiyen takımın santra noktasına en yakın oyuncusundan yeniden başlar.
+109|Vuran oyuncu
+110|Vuruşu yapan futbolcu topa en yakın olsa bile tekrar sahip olamaz; hesaplamada yok sayılır.
+111|Top dışarıda
+112|Top saha dışına çıkarsa, çıktığı yere en yakın rakip oyuncu topa sahip olur ve top onun karesine alınır. Top rakibe çarpıp çıksa dahi vuruşu yapan takımdan çıkmış sayılır.
+113|Kaleci
+114|Topun sahibi hesaplanırken kaleci, altıpasın içinde topa yakın olan taraftaki karede duruyormuş gibi varsayılır ve yakınlığı o kareden sayılır. Bu hesapla topa sahip olma hakkı kaleciye çıkarsa, kaleciye en yakın takım arkadaşı topa sahip olur ve top onun karesine alınır.
+115|Şut ve kaleci yönetimi
+116|Kaleye şut çekmeye karar veren oyuncu, vuruştan önce bunu rakibine bildirmek zorundadır. Rakip, kaleciyi arkasındaki çubukla istediği pozisyona getirir; çubuğu bıraktığı andan itibaren kaleciye tekrar müdahale edemez ve kaleci olduğu yerde kalır. Langırttaki gibi şut anında kaleciyi çevirmek ya da oynatmak yoktur: kaleci önceden konumlandırılır, şut sonra çekilir.
+117|Çizgi kararı
+118|Gol ve dışarı kararlarında topun tamamının çizgiyi geçmesi gerekir: izdüşümü çizgiye temas etmemelidir.
+119|Opsiyonel kurallar
+120|İsteğe bağlıdır. Hangilerinin uygulanacağı konusunda maç başlamadan önce anlaşılmış olmalıdır.
+121|Top Kapma
+122|Strateji +
+123|Topa sahip olmayan takımın bir oyuncusu, pozisyon alma gücüyle topa sahip rakibin karesine ulaşabiliyorsa ve genel becerisi daha yüksekse topu kapar; hamlesini, topu kaptığı karenin bitişiğindeki herhangi bir kareden başlayarak yapar.
+124|Genel becerisi düşükse, rakibe ulaştıktan sonra artan her pozisyon alma birimi için genel beceriye +3 eklenir. Örnek: pozisyon alma gücü 5 olan ve rakibine 3. karede ulaşan 80 becerili futbolcu 86 sayılır.
+125|Hesap sonunda beceriler eşitse girişim başarısızdır ve hamle baştan yapılır.
+126|Stratejik ve aritmetik düşünmeyi öne çıkarır; hamleler yavaşladığı için akıcılığı düşürür.
+127|Yarı Saha Gerisi Gol Yok
+128|Akıcılık +
+129|Topa sahip olan oyuncu orta saha çizgisinin gerisindeyken vuruş yaparsa gol olsa bile sayılmaz ve vuruş tekrarlanır.
+130|Topun dışarı çıkma oranını azaltır, oyunu akıcılaştırır; gol atmayı zorlaştırır.
+131|Ofsayt
+132|Gerçekçilik +
+133|Vuruşu yapan takımın bir oyuncusu, en gerideki rakip oyuncunun bulunduğu kare sırasından 1 veya daha fazla kare öndeyse topa sahip olma hesaplamasında dikkate alınmaz.
+134|Gol sayısını düşürür, daha gerçekçi bir maç sunar.
+135|Taç Bizim
+136|Top bir oyuncuya çarpıp taç çizgisinden çıkarsa taç, topun çarptığı takımın rakibinin olur. Top, taç hakkını kazanan takımın çıkış noktasına en yakın oyuncusunun karesine bırakılır.
+137|Takımlar arasında “değdi / değmedi” anlaşmazlıklarına yol açabilir.
+138|Üç Korner Bir Penaltı
+139|Hücum +
+140|Top rakip oyuncuya çarpıp kale çizgisinden çıkarsa korner sayılır; korner kullanılmaz, 3 korner olunca 1 penaltı kazanılır.
+141|Penaltı sırasında kale önündeki savunma oyuncuları geçici olarak kaldırılır ve vuruştan sonra aynı karelere geri konur.
+142|Özel Kart Sayılır
+143|Koleksiyon
+144|Yalnızca koleksiyonu tamamlayanların sahip olabildiği özel kartlar oyuna dahil edilir ve sahibine avantaj sağlar.
+145|İki tarafın da bu kartlara sahip olması daha adil bir maç sağlar.
+146|Pas Şartı
+147|Oyuna başlamadan önce takımlar bir x sayısı üzerinde anlaşır. Bir takımın kaleye şut çekme hakkını elde edebilmesi için topu rakibe kaptırmadan art arda en az x isabetli pas yapması gerekir.
+148|x sayısı karşılıklı anlaşmayla belirlenir.
+149|02 — Geri Bildirim
+150|Deneme sürümünü oynadıysan görüşlerin oyunun son halini şekillendirecek.
+151|Anketi doldurmak için tarayıcında JavaScript açık olmalı.
+152|© 2026 Soccer Chess. Tüm hakları saklıdır.
+153|Soccer Chess ana sayfa
+154|Ana menü
+155|Dil / Language
+156|Soccer Chess logosu
+157|Durumu buraya yazın
+158|Oyunun iki yönü
+159|Sahayı büyük boyutta aç
+160|Soccer Chess sahası: 30 sütun ve 40 sıradan oluşan kareli futbol sahası
+161|Isınma turu
+162|Önce seni tanıyalım.
+163|Yaş aralığın?
+164|12 ve altı
+165|45 ve üzeri
+166|Kaç maç oynadın?
+167|7 ve üzeri
+168|Kaç kişiyle oynadınız?
+169|2 kişi
+170|3–4 kişi
+171|5 ve üzeri
+172|Masa oyunlarıyla aran nasıl?
+173|Sık oynarım
+174|Ara sıra
+175|Nadiren
+176|Futbolla aran nasıl?
+177|Oynarım ve izlerim
+178|Sadece izlerim
+179|Pek ilgim yok
+180|Kurallar
+181|Oyunu öğrenmek nasıl geçti?
+182|Kuralları öğrenmek nasıldı?
+183|Çok kolay
+184|Kolay
+185|Orta
+186|Zor
+187|Çok zor
+188|Kuralları kavraman ne kadar sürdü?
+189|5 dakikadan az
+190|5–15 dakika
+191|15–30 dakika
+192|30 dakikadan fazla
+193|Kuralları nereden öğrendin?
+194|Bu siteden
+195|Yazılı kural metninden
+196|Biri anlattı
+197|Oynarken çözdük
+198|Maç sırasında kural anlaşmazlığı yaşadınız mı?
+199|Hiç
+200|Bir iki kez
+201|Sık sık
+202|Topun kimde olduğunu hesaplamak (kare sayma) nasıldı?
+203|Kolay ve hızlı
+204|İdare eder
+205|Oyunu yavaşlatıyor
+206|Kafa karıştırıcı
+207|Sahada
+208|Maçın kendisi.
+209|Kaç hamle turuyla oynadınız?
+210|1 tur
+211|2 tur
+212|3 ve üzeri
+213|Bir maç yaklaşık ne kadar sürdü?
+214|15 dakikadan az
+215|30–60 dakika
+216|1 saatten fazla
+217|Maç süresi nasıl geldi?
+218|Kısa
+219|Tam kıvamında
+220|Uzun
+221|Vuruş yapmak nasıldı?
+222|Zor ama keyifli
+223|Fazla kolay
+224|Maçta hangisi daha ağır bastı?
+225|İkisi dengeli
+226|Vuruş becerisi
+227|Hangi opsiyonel kuralları denediniz?
+228|Hiçbirini
+229|Saha, piyonlar, top ve kalecinin kalitesi nasıldı?
+230|Çok iyi
+231|İyi
+232|Zayıf
+233|Tribünden yorum
+234|Genel izlenimin.
+235|En çok neyi sevdin?
+236|Strateji kurmak
+237|Vuruş yapmak
+238|Gol atmak
+239|Rakibin planını bozmak
+240|Arkadaşlarla rekabet
+241|Futbolcu kartları ve değerleri
+242|Soccer Chess'e 10 üzerinden kaç verirsin?
+243|Tekrar oynar mısın?
+244|Kesinlikle
+245|Muhtemelen
+246|Emin değilim
+247|Sanmıyorum
+248|Arkadaşına önerir misin?
+249|Belki
+250|Hayır
+251|Son düdük
+252|Piyasaya çıkmadan önce son sorular.
+253|Satışa çıksa alır mıydın?
+254|Hemen alırım
+255|Fiyatına bağlı
+256|Hediye olarak alırım
+257|Almam
+258|Sence makul fiyatı ne olmalı? (TL)
+259|Bu site kuralları anlamana yetti mi?
+260|Evet, yeterli
+261|Kısmen
+262|Video olsa daha iyi olurdu
+263|Çok hızlı gönderildi. Bir dakika sonra tekrar dener misin?
+264|Gönderilemedi. Bağlantını kontrol edip tekrar dener misin?
+265|Birden fazla seçebilirsin
+266|Örn. 2500
+267|TL
+268|yanıtlandı
+269|Yaklaşık 2 dakika sürer. Hiçbir soru zorunlu değil; aklına yatanları işaretle, gerisini geç.
+270|Yanıtları gönder ve detaylı görüş ve öneriye geç
+271|Göndermeden önce en az bir soruyu yanıtlar mısın?
+272|Gönderiliyor…
+273|İstersen adın ya da ulaşabileceğimiz bir adres
+274|Neyi değiştirirdin? Hangi kural kafanı karıştırdı? Aklına gelen her şey işimize yarar.
+275|Gönder
+276|Yazmadan bitir
+277|Yanıtların ulaştı
+278|Detaylı görüş ve öneri
+279|Seçenekler her şeyi anlatmaz. Oyunu daha iyi yapacak fikrini, yaşadığın sorunu ya da hoşuna gideni kendi cümlelerinle yaz.
+280|Görüş ve önerin
+281|Ad / iletişim (isteğe bağlı)
+282|Göndermek için birkaç cümle yazar mısın? Yazmak istemezsen "Yazmadan bitir" de.
+283|Tamamlandı
+284|Teşekkürler, maçın adamı sensin.
+285|Yanıtların ve görüşün bize ulaştı. Soccer Chess'in son hâlinde senin de payın olacak.
+286|Yanıtların bize ulaştı. Soccer Chess'in son hâlinde senin de payın olacak.
+287|Siz
+288|Ek bilgi verin ya da yeni bir soru sorun
+289|Durumu birkaç kelimeyle yazar mısın?
+290|AI Hakem karar veriyor…
+291|Çok hızlı soruldu. Bir dakika sonra tekrar dener misin?
+292|AI Hakem şu an yanıt veremiyor.
+293|AI Hakeme ulaşılamadı.
+294|(pointer: fine)
+295|Enter
+296|Sohbeti temizle
