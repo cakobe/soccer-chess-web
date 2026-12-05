@@ -55,6 +55,7 @@ BAŞLANGIÇ
 
 VURUŞ VE TOPUN SAHİBİ
 - Topa, futbolcu piyonunun istenen yeriyle vuruş yapılabilir.
+- Topu kare içinde yerleştirme: topa sahip olan oyuncu, futbolcu piyonu topun bulunduğu kareye temas etmek şartıyla, vuruştan önce topu o karenin içinde istediği yere koyabilir ve vuruşu oradan yapabilir. Top yalnızca bulunduğu karenin içinde yeniden yerleştirilebilir, başka bir kareye taşınamaz. Piyon topun karesine temas etmiyorsa top bulunduğu yerden oynanır. Topu elle yerleştirmek vuruş sayılmaz; vuruş hakkı futbolcu piyonu topa dokunduğunda kullanılmış olur.
 - Bir futbolcu ile topa dokunulduğu anda vuruş hakkı kullanılmış sayılır.
 - Vuruştan sonra topun bulunduğu kareye en yakın karedeki futbolcu topa sahip olur ve topun başına geçer. Top hareket ettirilmez, futbolcu piyonu taşınır.
 - Yakınlık, futbolcudan topa en az kareyle ulaşma mesafesidir (çapraz sayma dahil).
